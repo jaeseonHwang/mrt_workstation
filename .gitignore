@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Symlinks to code repos
+workspace/**/repos/
+
+# Sensitive
+.env
+*.key
+credentials.json
+
+# Temp
+*.tmp
+*.bak

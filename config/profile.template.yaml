@@ -1,0 +1,48 @@
+# Dev Workstation Profile
+# /project:init 명령어로 자동 생성되거나, 직접 작성할 수 있습니다.
+
+personal:
+  name: ""                        # 이름 또는 닉네임
+  role: ""                        # 예: "백엔드 개발자", "풀스택 개발자"
+  years_of_experience: 0          # 경력 연차
+
+tech_stack:
+  primary_languages: []           # 예: ["Kotlin", "TypeScript"]
+  backend: []                     # 예: ["Spring Boot", "JPA", "Redis", "Kafka"]
+  frontend: []                    # 예: ["React", "Next.js"]
+  infrastructure: []              # 예: ["Docker", "Kubernetes", "AWS"]
+  data: []                        # 예: ["PostgreSQL", "Elasticsearch"]
+
+company:
+  name: ""                        # 회사명 (프리랜서/학생이면 비워둠)
+  team: ""                        # 소속 팀
+  project_root: ""                # 로컬 프로젝트 경로 (예: ~/dev/repo/)
+  git_org: ""                     # Git 조직 (예: github.com/mycompany)
+  repos: []                       # 주요 repo 목록
+
+growth:
+  # 상세는 growth/focus-areas.md에서 관리
+  tech_focus: []                  # 기술 집중 영역 키워드 (예: ["분산시스템", "성능최적화"])
+  domain_focus: []                # 도메인 집중 영역 키워드 (예: ["결제", "검색"])
+
+wiki:
+  platform: ""                    # "notion" | "confluence" | "obsidian" | "other"
+  # Notion 설정
+  # notion_workspace: ""
+  # notion_knowledge_db: ""       # 지식 저장 DB ID
+  # Confluence 설정
+  # confluence_base_url: ""
+  # confluence_space_key: ""
+
+tools:
+  project_management: ""          # "jira" | "linear" | "github_issues" | "notion" | "none"
+  design: ""                      # "figma" | "none"
+  messenger: ""                   # "slack" | "teams" | "discord" | "none"
+
+language:
+  conversation: "ko"              # 대화/문서 언어
+  code: "en"                      # 코드/커밋 메시지 언어
+
+workspace:
+  code_root: ""                   # 코드 분석용 참조 경로 (예: ~/dev/repo/)
+  workspace_root: ""              # 격리 작업 경로 (예: ~/dev/repo/workspace/)
